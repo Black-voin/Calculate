@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Компактный многофункциональный калькулятор</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <div class="calculator">
+            <div class="display">
+                <div class="memory-indicator" id="memoryIndicator"></div>
+                <div class="previous-operation" id="previousOperation"></div>
+                <div class="current-operation" id="currentOperation">0</div>
+            </div>
+            
+            <div class="buttons">
+                <!-- Функциональные кнопки -->
+                <button class="function" data-action="memory-clear">MC</button>
+                <button class="function" data-action="memory-recall">MR</button>
+                <button class="function" data-action="memory-add">M+</button>
+                <button class="function" data-action="memory-subtract">M-</button>
+                
+                <!-- Дополнительные функции -->
+                <button class="function" data-action="clear">C</button>
+                <button class="function" data-action="delete">⌫</button>
+                <button class="function" data-action="percent">%</button>
+                <button class="operator" data-action="divide">÷</button>
+                
+                <!-- Числа и операции -->
+                <button class="number" data-number="7">7</button>
+                <button class="number" data-number="8">8</button>
+                <button class="number" data-number="9">9</button>
+                <button class="operator" data-action="multiply">×</button>
+                
+                <button class="number" data-number="4">4</button>
+                <button class="number" data-number="5">5</button>
+                <button class="number" data-number="6">6</button>
+                <button class="operator" data-action="subtract">-</button>
+                
+                <button class="number" data-number="1">1</button>
+                <button class="number" data-number="2">2</button>
+                <button class="number" data-number="3">3</button>
+                <button class="operator" data-action="add">+</button>
+                
+                <!-- Специальные кнопки -->
+                <button class="function" data-action="plus-minus">±</button>
+                <button class="number" data-number="0">0</button>
+                <button class="number" data-number=".">.</button>
+                <button class="equals" data-action="equals">=</button>
+                
+                <!-- Научные функции -->
+                <button class="scientific" data-action="square">x²</button>
+                <button class="scientific" data-action="square-root">√</button>
+                <button class="scientific" data-action="inverse">1/x</button>
+                <button class="scientific" data-action="power">xʸ</button>
+            </div>
+            
+            <div class="mode-toggle">
+                <button class="mode-btn active" id="basicMode">Базовый</button>
+                <button class="mode-btn" id="scientificMode">Научный</button>
+            </div>
+            
+            <div class="info">
+                <p><i class="fas fa-lightbulb"></i> Используйте клавиатуру для ввода</p>
+                <p class="keyboard-hint">
+                    Цифры 0-9, +, -, *, /, =, Enter, Backspace, Escape
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
